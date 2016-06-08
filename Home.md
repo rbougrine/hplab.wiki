@@ -1,4 +1,4 @@
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_Charlie_final-01.jpg" width=150">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_Charlie_final-01.jpg" width=250">
 
 ## Introductie
 Bij het starten van het spel wordt allereerst aan het team de spelregels uitgelegd. Hierbij wordt ook de besturing beschreven. Hier kan het team ook een teamnaam opgeven, wat later op de (high) score website getoond wordt, samen met de tijd waarin men ontsnapt is. 
