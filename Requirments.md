@@ -1,3 +1,6 @@
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/fold.jpg" width=430">
+
+
 
 ## Benodigde hardware
  Deze game werkt met de Cardboard om de VR ervaring te realiseren. <br> 
