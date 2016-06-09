@@ -1,6 +1,6 @@
 # Wiki navigation
 * [Homepage][home]
-* [Apply][Apply]
+* [Apply][apply]
 * [Requirements][requirements]<br />
 &nbsp;1. [Hardware][requirementshardware]<br />
 &nbsp;2. [Software][requirementssoftware]<br />
@@ -10,7 +10,7 @@
 &nbsp;3. [Website][website]<br />
 
 [home]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki
-[escaperoom]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[apply]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
