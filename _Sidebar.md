@@ -9,7 +9,7 @@
 &nbsp;2. [Installatie game][installgame]<br />
 &nbsp;3. [Website][website]<br />
 
-[home]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki
+[home]: https://github.com/rbougrine/hplab/wiki
 [apply]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
