@@ -1,10 +1,10 @@
 ## Benodigde Software
 
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/unity.jpg" width=430">
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/vs.png" width=430">
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/blender_logo_socket.png" width=430">
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/PhpStorm_400x400_Twitter_logo_white.png" width=430">
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/16E.png" width=430">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/unity.jpg" width=110">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/vs.png" width=150">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/blender_logo_socket.png" width=180">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/PhpStorm_400x400_Twitter_logo_white.png" width=70">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/16E.png" width=80">
 
 
 
