@@ -1,6 +1,6 @@
 # Wiki navigation
 * [Homepage][home]
-* [APPLY][escaperoom]
+* [Apply][Apply]
 * [Requirements][requirements]<br />
 &nbsp;1. [Hardware][requirementshardware]<br />
 &nbsp;2. [Software][requirementssoftware]<br />
