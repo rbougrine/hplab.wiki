@@ -16,5 +16,5 @@
 [requirementssoftware]: https://github.com/rbougrine/hplab/wiki/Software
 [systeem]: https://github.com/rbougrine/hplab/wiki/Server
 [server]: https://github.com/rbougrine/hplab/wiki/Server
-[opzettengame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[opzettengame]: https://github.com/rbougrine/hplab/wiki/Game-opzetten
 [website]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
