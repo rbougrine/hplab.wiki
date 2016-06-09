@@ -1,5 +1,6 @@
 # Project opzetten
-https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/google-cardboard.png
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/google-cardboard.png" width=440">
+
 
 1. Unity installeren en downloaden
 
