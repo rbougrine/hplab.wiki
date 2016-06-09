@@ -3,7 +3,7 @@
 
 
 ## Introductie
-Bij het starten van het spel wordt allereerst aan het team de spelregels uitgelegd. Hierbij wordt ook de besturing beschreven. Hier kan het team ook een teamnaam opgeven, wat later op de (high) score website getoond wordt, samen met de tijd waarin men ontsnapt is. 
+Bij het starten van het spel wordt allereerst gevraagd om in te loggen of zich te registeren. Hierna wordt het het gestart. Met behulp van gekozen naam wordt de (high) score op de website getoond.
 
 ## Tijdens het spel
-Als het team klaar is met het lezen van de spelregels en het instellen van de teamnaam, kan het spel begonnen worden.r is met het lezen van de spelregels en het instellen van de teamnaam, kan het spel begonnen worde
+Na het inloggen zal de speler geïnformeerd worden hoe het spel gespeeld kan worden waarna het spel begint. De speler heeft de gelegenheid om in de het woonhuis rond te lopen en mini games te doen. Ook kan de speler kiezen om direct de het hoofdspel te spelen. 
