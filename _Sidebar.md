@@ -11,8 +11,8 @@
 
 [home]: https://github.com/rbougrine/hplab/wiki
 [apply]: https://github.com/rbougrine/hplab/wiki/Apply
-[requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
-[requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
+[requirements]:https://github.com/rbougrine/hplab/wiki/Requirments
+[requirementshardware]: https://github.com/rbougrine/hplab/wiki/Requirments
 [requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
 [systeem]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [server]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
