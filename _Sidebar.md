@@ -10,7 +10,7 @@
 &nbsp;3. [Website][website]<br />
 
 [home]: https://github.com/rbougrine/hplab/wiki
-[apply]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[apply]: https://github.com/rbougrine/hplab/wiki/Apply
 [requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
 [requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
