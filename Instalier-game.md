@@ -1,0 +1,13 @@
+# Project opzetten
+
+1. Unity installeren en downloaden
+
+1. Installeer Adroid en Apple plugin 
+
+1. <p><a href="http://www.w3schools.com/html/">Google cardboard SDK</a> donwloaden 
+
+1. Project downloaden van uit Github
+
+1. Het project openen in Unity 
+
+    **And code !!!**
