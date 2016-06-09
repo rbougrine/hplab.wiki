@@ -6,7 +6,7 @@
 &nbsp;2. [Software][requirementssoftware]<br />
 * [Systeem][systeem]<br />
 &nbsp;1. [Opzetten server][server]<br />
-&nbsp;2. [Installatie game][installgame]<br />
+&nbsp;2. [Opzetten game][opzettengame]<br />
 &nbsp;3. [Website][website]<br />
 
 [home]: https://github.com/rbougrine/hplab/wiki
@@ -16,5 +16,5 @@
 [requirementssoftware]: https://github.com/rbougrine/hplab/wiki/Software
 [systeem]: https://github.com/rbougrine/hplab/wiki/Server
 [server]: https://github.com/rbougrine/hplab/wiki/Server
-[installgame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[opzettengame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
 [website]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
