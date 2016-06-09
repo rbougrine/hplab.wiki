@@ -1,4 +1,4 @@
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_Charlie_final-01.jpg" width=250">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_Charlie_final-01.jpg" width=150">
 <img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_voor_tussenpresentatie.png" width=380">
 
 
