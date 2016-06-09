@@ -18,7 +18,7 @@ Sean Cui
 ## Communicatie
 Annick Schavenmaker <br>
 Jurjen Nouhet <br>
-Many de Krijf <br>
+Mandy de Kruijf<br>
 
 
 ***
