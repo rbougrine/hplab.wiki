@@ -1,6 +1,6 @@
 # Wiki navigation
 * [Homepage][home]
-* [Escape room][escaperoom]
+* [Apply ][Apply]
 * [Requirements][requirements]<br />
 &nbsp;1. [Hardware][requirementshardware]<br />
 &nbsp;2. [Software][requirementssoftware]<br />
@@ -9,12 +9,12 @@
 &nbsp;2. [Installatie game][installgame]<br />
 &nbsp;3. [Website][website]<br />
 
-[home]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki
-[escaperoom]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
-[requirements]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
-[requirementshardware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Requirements
-[requirementssoftware]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Software-Requirements
-[systeem]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
-[server]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
-[installgame]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
-[website]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[home]: https://github.com/
+[escaperoom]: https://github.com/
+[requirements]: https://github.com/
+[requirementshardware]: https://github.com/
+[requirementssoftware]: https://github.com/
+[systeem]: https://github.com/
+[server]: https://github.com/
+[installgame]: https://github.com/
+[website]: https://github.com/
