@@ -6,4 +6,4 @@
 ### IOS
 * <h10>Voor ios telefoons moet de apk gebuild worden en later met een mac computer naar de Appstore gedistribueerd worden. </h10>
 
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/apple-ios-google-android.jpg" width=330">
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/apple-ios-google-android.jpg" width=430">
