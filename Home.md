@@ -6,4 +6,4 @@
 Bij het starten van het spel wordt allereerst gevraagd om in te loggen of zich te registeren. Hierna wordt het het gestart. Met behulp van gekozen naam wordt de (high) score op de website getoond.
 
 ## Tijdens het spel
-Na het inloggen zal de speler geïnformeerd worden hoe het spel gespeeld kan worden waarna het spel begint. De speler heeft de gelegenheid om in de het woonhuis rond te lopen en mini games te doen. Ook kan de speler kiezen om direct de het hoofdspel te spelen. 
+Na het inloggen zal de speler geïnformeerd worden hoe het spel gespeeld kan worden waarna het spel begint. De speler heeft de gelegenheid, om in de het woonhuis rond te lopen en mini games te doen. Ook kan de speler kiezen om direct de het hoofdspel te spelen.
