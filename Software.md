@@ -1,6 +1,6 @@
 ## Benodigde Software
 
-<h5> Om voor dit project te programmeren zijn er meerdere software producten en dependencies nodig. <br> Deze zijn: <h5>
+<h10>Om voor dit project te programmeren zijn er meerdere software producten en dependencies nodig. <br> Deze zijn: <h10>
 * Visual Studio
 * Unity 
 * Blender 
