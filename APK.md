@@ -1,6 +1,5 @@
 ## Game Distribueren
-<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/apple-ios-google-android.jpg" width=430">
-
+<img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/apple-ios-google-android.jpg" width=330">
 ### Android 
 * <h10> Voor android telefoons kan met unity een apk gebuild worden die op de website gedonwload kan worden</h10> <br>
 * <h10> Ook kan de apk geüpload worden op google play waarna deze geïnstalleerd kan worden </h10>
