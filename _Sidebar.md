@@ -18,5 +18,5 @@
 [systeem]: https://github.com/rbougrine/hplab/wiki/Server
 [server]: https://github.com/rbougrine/hplab/wiki/Server
 [opzettengame]: https://github.com/rbougrine/hplab/wiki/Game-opzetten
-[apk]: https://github.com/Michelleritzema/Happee-Escape-Room/wiki/Escape-Room
+[apk]: https://github.com/rbougrine/hplab/wiki/APK
 [website]: https://github.com/rbougrine/hplab/wiki/Website
