@@ -16,7 +16,7 @@ Randa Bougrine
 Sean Cui 
 
 ## Communicatie
-Annick Schavenmaker <br>
+Annick Schavemaker <br>
 Jurjen Nouhet <br>
 Mandy de Kruijf<br>
 
