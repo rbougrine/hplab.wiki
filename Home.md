@@ -1,9 +1,24 @@
 <img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_Charlie_final-01.jpg" width=230">
 <img src="https://github.com/rbougrine/hplab/blob/Refactor-Statusbar/Images/Logo_voor_tussenpresentatie.png" width=380">
 
+****
+Dit is de wiki voor de cardboard game Apply. Apply biedt middelbare scholen de mogelijkheid om virtual reality  <br> in hun  lesprogramma te verwerken. Door middel van mini-games, elk over een ander onderwerp binnen de techniek, <br> kunnen leerlingen kennis maken met alle verschillende aspecten van deze sector.  <br> De game heeft als doel om meer meisjes te motiveren om een technische opleiding te kiezen.
 
-## Introductie
-Bij het starten van het spel wordt allereerst gevraagd om in te loggen of zich te registeren. Hierna wordt het het gestart. Met behulp van gekozen naam wordt de (high) score op de website getoond.
+Apply  is ontwikkeld in opdracht van de Gemeente Rotterdam.
+ <br> Het spel is ontworpen en uitgewerkt  door Charlie een multidisciplinaire, bestaande uit de volgende leden:
 
-## Tijdens het spel
-Na het inloggen zal de speler geïnformeerd worden hoe het spel gespeeld kan worden waarna het spel begint. De speler heeft de gelegenheid, om in de het woonhuis rond te lopen en mini games te doen. Ook kan de speler kiezen om direct de het hoofdspel te spelen.
+
+## Informatica
+Anny Aidinian <br>
+Randa Bougrine
+
+## CMD
+Sean Cui 
+
+## Communicatie
+Annick Schavenmaker <br>
+Jurjen Nouhet <br>
+Many de Krijf <br>
+
+
+***
