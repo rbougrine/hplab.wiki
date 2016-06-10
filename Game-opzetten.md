@@ -6,7 +6,7 @@
 
 1. Installeer Adroid en Apple plugin 
 
-1. <p><a href="http://www.w3schools.com/html/">Google cardboard SDK</a> donwloaden 
+1. <p><a href="https://developers.google.com/vr/unity/#features">Google cardboard SDK</a> donwloaden 
 
 1. Project downloaden van uit Github
 
