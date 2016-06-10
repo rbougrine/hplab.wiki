@@ -6,7 +6,7 @@ Dit is de wiki voor de cardboard game Apply. Apply biedt middelbare scholen de m
 
 ## Het team
 Apply  is ontwikkeld in opdracht van de Gemeente Rotterdam.<br> 
-Het spel is ontworpen en uitgewerkt  door Charlie een multidisciplinaire team, <br>  bestaande uit de volgende leden:
+Het spel is ontworpen en uitgewerkt  door Team Charlie een multidisciplinaire team, <br>  bestaande uit de volgende leden:
 
 
 ## Informatica
